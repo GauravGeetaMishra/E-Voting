@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+ <style>
+        .box {
+            width: 250px;
+            padding: 20px;
+            border: 2px solid black;
+            border-radius: 10px;
+            font-family: Arial;
+        }
+        .title {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        .candidates {
+            margin-left: 15px;
+        }
+        body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <div class="title">Vote — Sabka Adhikar</div>
+
+    <h4 align = 'center'>Candidates</h4>
+
+    <form action="vote" method="post">
+
+        <div class="candidates">
+    <input type="radio" name="candidateId" value="1" required> Nitish Kumar - NDA <br>
+    <input type="radio" name="candidateId" value="2"> Tejashvi Yadav - RJD <br>
+    <input type="radio" name="candidateId" value="3"> Prashant Kishor - JSP <br>
+    <input type="radio" name="candidateId" value="4"> Tejpratap Yadav - JJD <br>
+</div>
+
+        <br>
+       <button type="submit" style="display:block; margin: 0 auto;">Vote</button>
+    </form>
+</div>
+
+</body>
+</html>
